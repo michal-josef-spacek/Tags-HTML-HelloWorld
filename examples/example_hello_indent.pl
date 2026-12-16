@@ -60,7 +60,7 @@ print encode_utf8($tags->flush);
 # .hello-world {
 #         margin: auto;
 #         padding: 1em;
-#         backround-color: yellow;
+#         background-color: yellow;
 # }
 # </style>
 #   </head>

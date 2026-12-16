@@ -63,7 +63,7 @@ sub _process_css {
 		['s', '.hello-world'],
 		['d', 'margin', 'auto'],
 		['d', 'padding', '1em'],
-		['d', 'backround-color', 'yellow'],
+		['d', 'background-color', 'yellow'],
 		['e'],
 	);
 
@@ -229,7 +229,7 @@ Returns undef.
 
  # Output:
  # <!DOCTYPE html>
- # <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta name="author" content="Michal Josef Špaček" /><meta name="generator" content="Tags::HTML::Page::Begin" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Hello world!</title><style type="text/css">.hello-world{margin:auto;padding:1em;backround-color:yellow;}
+ # <html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta name="author" content="Michal Josef Špaček" /><meta name="generator" content="Tags::HTML::Page::Begin" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Hello world!</title><style type="text/css">.hello-world{margin:auto;padding:1em;background-color:yellow;}
  # </style></head><body><div class="hello-world">Hello world!</div></body></html>
 
 =head1 EXAMPLE2
@@ -296,7 +296,7 @@ Returns undef.
  # .hello-world {
  #         margin: auto;
  #         padding: 1em;
- #         backround-color: yellow;
+ #         background-color: yellow;
  # }
  # </style>
  #   </head>
