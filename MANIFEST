@@ -3,6 +3,7 @@ examples/example_hello_indent.pl
 examples/example_hello_raw.pl
 examples/plack_app_hello.pl
 HelloWorld.pm
+images/plack_app_hello.png
 inc/Module/Install.pm
 inc/Module/Install/AuthorRequires.pm
 inc/Module/Install/AuthorTests.pm
